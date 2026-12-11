@@ -38,7 +38,7 @@
     "bootstrap-vue": "^2.17.3",
     "core-js": "^3.6.5",
     "font-awesome": "^4.7.0",
-    "jquery": "3.4.1",
+    "jquery": "3.7.1",
     "lz-string": "^1.4.4",
     "popper.js": "^1.15.0",
     "v-runtime-template": "^1.10.0",
