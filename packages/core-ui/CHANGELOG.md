@@ -3,6 +3,17 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [0.5.4](https://github.com/molgenis/molgenis-frontend/compare/@molgenis-ui/core-ui@0.5.3...@molgenis-ui/core-ui@0.5.4) (2026-12-17)
+
+
+### Bug Fixes
+
+* upgrade jquery ([#748](https://github.com/molgenis/molgenis-frontend/issues/748)) ([6307331](https://github.com/molgenis/molgenis-frontend/commit/6307331208b0bb0c1e13e564e9682acbe4e45f0e))
+
+
+
+
+
 ## [0.5.3](https://github.com/molgenis/molgenis-frontend/compare/@molgenis-ui/core-ui@0.5.2...@molgenis-ui/core-ui@0.5.3) (2022-02-03)
 
 **Note:** Version bump only for package @molgenis-ui/core-ui

@@ -3,6 +3,17 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [3.13.13](https://github.com/molgenis/molgenis-frontend/compare/@molgenis-ui/data-explorer@3.13.12...@molgenis-ui/data-explorer@3.13.13) (2026-12-17)
+
+
+### Bug Fixes
+
+* upgrade jquery ([#748](https://github.com/molgenis/molgenis-frontend/issues/748)) ([6307331](https://github.com/molgenis/molgenis-frontend/commit/6307331208b0bb0c1e13e564e9682acbe4e45f0e))
+
+
+
+
+
 ## [3.13.12](https://github.com/molgenis/molgenis-frontend/compare/@molgenis-ui/data-explorer@3.13.11...@molgenis-ui/data-explorer@3.13.12) (2022-02-11)
 
 
